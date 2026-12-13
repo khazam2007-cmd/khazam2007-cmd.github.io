@@ -1,0 +1,2061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdul Khader Shameer, PMP — Senior Fire, Security &amp; ELV Commissioning Portfolio</title>
+  <style>
+    :root {
+      --navy-950: #071120;
+      --navy-900: #0c1b33;
+      --navy-800: #13284b;
+      --navy-700: #1d3a68;
+      --slate-900: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50: #f8fafc;
+      --white: #ffffff;
+      --amber-600: #d97706;
+      --amber-500: #f59e0b;
+      --amber-100: #fef3c7;
+      --amber-50: #fffbeb;
+      --sky-600: #0284c7;
+      --sky-500: #0ea5e9;
+      --sky-100: #e0f2fe;
+      --sky-50: #f0f9ff;
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-100: #d1fae5;
+      --emerald-50: #ecfdf5;
+      --indigo-700: #4338ca;
+      --indigo-100: #e0e7ff;
+      --indigo-50: #eef2ff;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 14px 32px rgba(7, 17, 32, 0.16);
+      --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: Consolas, "Courier New", monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--slate-800);
+      background-color: var(--slate-50);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(7, 17, 32, 0.96);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--white);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      padding: 8px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--amber-500), #ea580c);
+      color: var(--navy-950);
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.25;
+      color: var(--white);
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: #94a3b8;
+      line-height: 1.25;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #cbd5e1;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      background-color: rgba(255, 255, 255, 0.09);
+      color: var(--white);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-ghost {
+      background-color: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.18);
+      color: var(--white);
+    }
+
+    .btn-ghost:hover {
+      background-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .btn-ghost.active {
+      background-color: var(--amber-500);
+      border-color: var(--amber-500);
+      color: var(--navy-950);
+    }
+
+    .btn-primary {
+      background-color: var(--sky-500);
+      border-color: var(--sky-500);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--sky-600);
+    }
+
+    .btn-amber {
+      background-color: var(--amber-500);
+      border-color: var(--amber-500);
+      color: var(--navy-950);
+    }
+
+    .btn-amber:hover {
+      background-color: var(--amber-600);
+      color: var(--white);
+    }
+
+    .btn-outline-dark {
+      background-color: var(--white);
+      border-color: var(--slate-300);
+      color: var(--slate-800);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--navy-800);
+      background-color: var(--slate-50);
+    }
+
+    .edit-banner {
+      display: none;
+      background-color: var(--amber-50);
+      border-bottom: 1px solid #fcd34d;
+      color: #78350f;
+      padding: 8px 0;
+      font-size: 13px;
+    }
+
+    body.editing-enabled .edit-banner {
+      display: block;
+    }
+
+    body.editing-enabled [data-editable="true"] {
+      outline: 1.5px dashed var(--amber-500);
+      outline-offset: 2px;
+      border-radius: 4px;
+      cursor: text;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 62%, #153663 100%);
+      color: var(--white);
+      padding: 52px 0 44px;
+      border-bottom: 4px solid var(--amber-500);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--amber-500);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 38px;
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-role {
+      font-size: 18px;
+      font-weight: 500;
+      color: #cbd5e1;
+      margin: 0 0 16px;
+    }
+
+    .hero-summary {
+      margin: 0 0 22px;
+      color: #e2e8f0;
+      font-size: 15px;
+      max-width: 70ch;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .contact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      font-size: 13px;
+      font-weight: 500;
+      transition: background-color 0.15s ease;
+    }
+
+    .contact-pill:hover {
+      background-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .cred-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cred-badge {
+      background-color: rgba(14, 165, 233, 0.15);
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #e0f2fe;
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .cred-badge.amber {
+      background-color: rgba(245, 158, 11, 0.16);
+      border-color: rgba(252, 211, 77, 0.45);
+      color: #fef3c7;
+    }
+
+    .hero-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+    }
+
+    .hero-card-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--amber-500);
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .snapshot-list {
+      list-style: none;
+      margin: 0 0 18px;
+      padding: 0;
+    }
+
+    .snapshot-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13.5px;
+      color: #e2e8f0;
+    }
+
+    .snapshot-list li:last-child {
+      border-bottom: none;
+    }
+
+    .snapshot-list strong {
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #93c5fd;
+    }
+
+    /* KPI Strip */
+    .kpi-section {
+      margin-top: -24px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+
+    .kpi-card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 3px solid var(--sky-500);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kpi-card.amber {
+      border-top-color: var(--amber-500);
+    }
+
+    .kpi-card.emerald {
+      border-top-color: var(--emerald-600);
+    }
+
+    .kpi-val {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .kpi-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--slate-800);
+      margin-bottom: 3px;
+    }
+
+    .kpi-desc {
+      font-size: 12px;
+      color: var(--slate-500);
+      line-height: 1.35;
+    }
+
+    /* Sections */
+    section.band {
+      padding: 58px 0;
+    }
+
+    section.band-alt {
+      background-color: var(--white);
+      border-top: 1px solid var(--slate-200);
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .section-tag {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--sky-600);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      margin: 0 0 6px;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.2;
+    }
+
+    .section-sub {
+      margin: 0;
+      color: var(--slate-600);
+      font-size: 15px;
+      max-width: 68ch;
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 28px;
+      border-left: 3px solid var(--slate-200);
+    }
+
+    .timeline-item {
+      position: relative;
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -37px;
+      top: 26px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--sky-500);
+      border: 3px solid var(--white);
+      box-shadow: 0 0 0 2px var(--sky-500);
+    }
+
+    .timeline-item.current::before {
+      background-color: var(--amber-500);
+      box-shadow: 0 0 0 2px var(--amber-500);
+    }
+
+    .timeline-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .role-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .company-line {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--sky-600);
+      margin-top: 2px;
+    }
+
+    .period-badge {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      background-color: var(--slate-100);
+      color: var(--slate-800);
+      border: 1px solid var(--slate-200);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    .timeline-item.current .period-badge {
+      background-color: var(--amber-100);
+      border-color: #fcd34d;
+      color: #92400e;
+    }
+
+    .bullet-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+    }
+
+    .bullet-list li {
+      margin-bottom: 6px;
+      color: var(--slate-700);
+      font-size: 14.5px;
+    }
+
+    .collapsible-extra {
+      display: none;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--slate-200);
+    }
+
+    .collapsible-extra.open {
+      display: block;
+    }
+
+    .toggle-details-btn {
+      margin-top: 10px;
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--sky-600);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .toggle-details-btn:hover {
+      text-decoration: underline;
+    }
+
+    /* Filter & Search Controls */
+    .controls-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+      background-color: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--slate-300);
+      background-color: var(--white);
+      color: var(--slate-700);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--navy-800);
+      color: var(--navy-900);
+    }
+
+    .filter-pill.active {
+      background-color: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .search-input {
+      min-width: 240px;
+      padding: 7px 12px;
+      border: 1px solid var(--slate-300);
+      border-radius: 7px;
+      font-size: 13px;
+      color: var(--slate-800);
+      background-color: var(--white);
+    }
+
+    .search-input:focus {
+      outline: 2px solid var(--sky-500);
+      border-color: var(--sky-500);
+    }
+
+    /* Domain Matrix Grid */
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .domain-card {
+      background-color: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .domain-card.highlight-hik {
+      border-color: #7dd3fc;
+      background-color: #f8fcff;
+    }
+
+    .domain-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background-color: var(--sky-100);
+      color: var(--sky-600);
+      margin-bottom: 8px;
+    }
+
+    .domain-badge.amber {
+      background-color: var(--amber-100);
+      color: #92400e;
+    }
+
+    .domain-badge.emerald {
+      background-color: var(--emerald-100);
+      color: var(--emerald-700);
+    }
+
+    .domain-card h3 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .oem-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .oem-tag {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      color: var(--slate-800);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .oem-tag.hik {
+      background-color: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .domain-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate-700);
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .sector-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background-color: var(--indigo-50);
+      color: var(--indigo-700);
+      border: 1px solid #c7d2fe;
+    }
+
+    .hcis-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 5px;
+      background-color: var(--emerald-50);
+      color: var(--emerald-700);
+      border: 1px solid #a7f3d0;
+    }
+
+    .project-card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .ceo-step {
+      font-size: 13.5px;
+      color: var(--slate-700);
+      margin-bottom: 8px;
+    }
+
+    .ceo-step strong {
+      color: var(--navy-900);
+    }
+
+    .project-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--slate-100);
+      flex-wrap: wrap;
+    }
+
+    .stack-mini {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--slate-500);
+    }
+
+    /* Architecture Topology */
+    .arch-switcher {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .arch-box {
+      background-color: var(--navy-950);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      border: 1px solid var(--navy-700);
+    }
+
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .arch-node {
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: left;
+      color: var(--white);
+    }
+
+    .arch-node:hover,
+    .arch-node.selected {
+      background-color: rgba(14, 165, 233, 0.16);
+      border-color: var(--sky-500);
+      transform: translateY(-2px);
+    }
+
+    .arch-node-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      color: var(--amber-500);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .arch-node-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .arch-node-sub {
+      font-size: 12px;
+      color: #cbd5e1;
+      line-height: 1.35;
+    }
+
+    .arch-inspector {
+      background-color: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+    }
+
+    .arch-inspector h4 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--amber-500);
+    }
+
+    .arch-inspector p {
+      margin: 0;
+      font-size: 13.5px;
+      color: #e2e8f0;
+    }
+
+    /* RCA Cards */
+    .rca-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    .rca-card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-left: 4px solid var(--amber-500);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .rca-card h4 {
+      margin: 0 0 6px;
+      font-size: 15.5px;
+      color: var(--navy-900);
+    }
+
+    .rca-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate-700);
+    }
+
+    /* Credentials, Education & Languages */
+    .creds-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 22px;
+    }
+
+    .panel {
+      background-color: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+    }
+
+    .panel h3 {
+      margin: 0 0 14px;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .nfpa-verify-card {
+      background-color: var(--white);
+      border: 1px solid #93c5fd;
+      border-left: 4px solid var(--sky-600);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+
+    .nfpa-verify-title {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--navy-900);
+    }
+
+    .nfpa-verify-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--slate-600);
+      margin-top: 3px;
+    }
+
+    .cert-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .cert-list li {
+      margin-bottom: 7px;
+      font-size: 14px;
+      color: var(--slate-700);
+    }
+
+    .edu-item {
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .edu-item:last-of-type {
+      border-bottom: none;
+      margin-bottom: 16px;
+      padding-bottom: 0;
+    }
+
+    .edu-deg {
+      font-weight: 700;
+      color: var(--navy-900);
+      font-size: 15px;
+    }
+
+    .edu-inst {
+      font-size: 13.5px;
+      color: var(--slate-600);
+    }
+
+    .lang-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .lang-chip {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .lang-name {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--navy-900);
+    }
+
+    .lang-level {
+      font-size: 12px;
+      color: var(--emerald-700);
+      font-weight: 600;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(7, 17, 32, 0.72);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background-color: var(--white);
+      border-radius: var(--radius-lg);
+      max-width: 640px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 20px;
+      color: var(--navy-900);
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--slate-700);
+      margin-bottom: 4px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--slate-300);
+      border-radius: 6px;
+      font-size: 13.5px;
+      color: var(--slate-800);
+    }
+
+    /* Footer */
+    footer.site-footer {
+      background-color: var(--navy-950);
+      color: #cbd5e1;
+      padding: 32px 0;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .matrix-grid,
+      .rca-grid,
+      .arch-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .creds-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .hero h1 {
+        font-size: 29px;
+      }
+      .kpi-grid,
+      .matrix-grid,
+      .projects-grid,
+      .rca-grid,
+      .arch-grid,
+      .lang-row {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    /* Print / PDF Styling */
+    @media print {
+      .topbar,
+      .edit-banner,
+      .controls-bar,
+      .arch-switcher,
+      .toggle-details-btn,
+      .project-footer .btn,
+      .no-print,
+      .modal-backdrop {
+        display: none !important;
+      }
+      body {
+        background-color: var(--white);
+        font-size: 12px;
+      }
+      .hero {
+        padding: 24px 0;
+        background: var(--navy-950) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .collapsible-extra {
+        display: block !important;
+      }
+      section.band {
+        padding: 24px 0;
+        break-inside: avoid;
+      }
+      .project-card,
+      .domain-card,
+      .timeline-item,
+      .rca-card {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">AKS</div>
+        <div>
+          <div class="brand-title">Abdul Khader Shameer, PMP®</div>
+          <div class="brand-sub">Fire, Security &amp; ELV Commissioning Lead · Jeddah, KSA</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#career">Career</a>
+        <a href="#oem-matrix">OEM Matrix</a>
+        <a href="#projects">Projects</a>
+        <a href="#architecture">HA Architecture</a>
+        <a href="#rca">Field RCA</a>
+        <a href="#credentials">Credentials</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-amber no-print" onclick="openAddProjectModal()">+ Add Project</button>
+        <button type="button" id="editModeBtn" class="btn btn-ghost no-print" onclick="toggleEditMode()">Edit Mode: Off</button>
+        <button type="button" class="btn btn-primary no-print" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Inline Edit Mode Banner -->
+  <div class="edit-banner" role="status">
+    <div class="container">
+      <strong>Edit Mode Active:</strong> Click any highlighted text block to edit directly in your browser, then click <strong>Print / Save PDF</strong> to export your customized dossier.
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow" data-editable="true">Executive Engineering &amp; Commissioning Portfolio</div>
+        <h1 data-editable="true">ABDUL KHADER SHAMEER, PMP®</h1>
+        <p class="hero-role" data-editable="true">Commissioning In-Charge · Fire Alarm, Fire Suppression, Security, Access Control, CCTV &amp; ELV Systems</p>
+        <p class="hero-summary" data-editable="true">
+          Commissioning and project engineering leader with over 17 years of experience across industrial, energy, water, and critical infrastructure projects in Saudi Arabia and India. Proven record in system design review, panel/server programming, FAT/SAT, multi-vendor integration, HCIS compliance handovers, root-cause troubleshooting, and end-user technical training.
+        </p>
+
+        <div class="contact-row">
+          <span class="contact-pill" data-editable="true">Jeddah, Saudi Arabia</span>
+          <a class="contact-pill" href="tel:+966504617630" data-editable="true">+966 504617630</a>
+          <a class="contact-pill" href="mailto:khazam2007@gmail.com" data-editable="true">khazam2007@gmail.com</a>
+          <a class="contact-pill" href="https://www.linkedin.com/in/abdulkhadershameer5" target="_blank" rel="noopener noreferrer">LinkedIn: abdulkhadershameer5</a>
+        </div>
+
+        <div class="cred-strip">
+          <span class="cred-badge amber">PMP® — Project Management Institute</span>
+          <span class="cred-badge">2025 NFPA 72 (ID: 2144218139 · Oct 2026)</span>
+          <span class="cred-badge">2026 NFPA 70 NEC (ID: 2144219105 · Oct 2026)</span>
+          <span class="cred-badge">HCIS SEC-02 / SEC-04 / SEC-06 · Stage 4</span>
+          <span class="cred-badge">NFPA 4, 75, 2010</span>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="hero-card-label">Commissioning &amp; Integration Snapshot</div>
+        <ul class="snapshot-list">
+          <li>
+            <strong>Current Leadership Role</strong>
+            <span data-editable="true">Commissioning In-Charge at REDA Hazard Control (Feb 2010 – Present)</span>
+          </li>
+          <li>
+            <strong>Core Platforms &amp; OEMs</strong>
+            <span data-editable="true">Tyco-Simplex, Honeywell Notifier ONYX, Autronica, VESDA-Xtralis, Fire-Pro, Lenel OnGuard, NEC ExpressCluster, Hikvision Enterprise, Genetec, Milestone, Geutebrück, Axis, Dahua</span>
+          </li>
+          <li>
+            <strong>Industrial Networking &amp; Protocols</strong>
+            <span data-editable="true">Fortinet FortiGate VLAN/Firewall, Moxa MGate Modbus/RS-232, BACnet, NFN Gateway, SCADA/DCS</span>
+          </li>
+          <li>
+            <strong>Academic Foundation</strong>
+            <span data-editable="true">B.E. Electrical &amp; Electronics (NMAMIT) + Industrial Automation &amp; DCS/PLC/SCADA (Prolific Technology)</span>
+          </li>
+        </ul>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="#projects" class="btn btn-amber" style="flex:1;">Explore Flagship Projects</a>
+          <a href="#architecture" class="btn btn-ghost" style="flex:1;">Inspect HA Topologies</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Verified KPI Strip -->
+  <section class="kpi-section">
+    <div class="container kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val" data-editable="true">17+ Yrs</div>
+        <div class="kpi-title">Engineering &amp; T&amp;C</div>
+        <div class="kpi-desc">Fire, suppression, security, instrumentation &amp; electrical commissioning.</div>
+      </div>
+      <div class="kpi-card emerald">
+        <div class="kpi-val" data-editable="true">100%</div>
+        <div class="kpi-title">System Acceptance</div>
+        <div class="kpi-desc">Audit-ready SAT records, backups &amp; authority sign-offs without observations.</div>
+      </div>
+      <div class="kpi-card amber">
+        <div class="kpi-val" data-editable="true">-25%</div>
+        <div class="kpi-title">Fault Resolution Time</div>
+        <div class="kpi-desc">Faster interface &amp; system fault closure via root-cause analysis and testing.</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val" data-editable="true">98%</div>
+        <div class="kpi-title">Design Conformity</div>
+        <div class="kpi-desc">Wiring terminations, panels, cable trays &amp; impulse tubing inspection fidelity.</div>
+      </div>
+      <div class="kpi-card emerald">
+        <div class="kpi-val" data-editable="true">Zero</div>
+        <div class="kpi-title">Commissioning Incidents</div>
+        <div class="kpi-desc">Strict permit-to-work, safety controls &amp; team supervision across live sites.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Progression Timeline -->
+  <section id="career" class="band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Chronological Experience</div>
+          <h2 class="section-title">Career Progression &amp; Commissioning Impact</h2>
+          <p class="section-sub">End-to-end execution across Western Region KSA infrastructure, YANSAB petrochemicals, and nuclear power plant electrical systems.</p>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <!-- REDA Hazard Control -->
+        <article class="timeline-item current">
+          <div class="timeline-top">
+            <div>
+              <h3 class="role-title" data-editable="true">Commissioning In-Charge</h3>
+              <div class="company-line" data-editable="true">REDA Hazard Control · Yanbu &amp; Western Region, Saudi Arabia</div>
+            </div>
+            <span class="period-badge">Feb 2010 – Present</span>
+          </div>
+          <ul class="bullet-list">
+            <li data-editable="true">Engineered fire alarm, fire suppression, CCTV, access control, and physical security systems by converting codes and design intent into commissioning-ready solutions, achieving <strong>100% system acceptance</strong> at handover.</li>
+            <li data-editable="true">Coordinated with project management and construction teams through structured handover reviews and punch list closure, enabling on-schedule transition from construction to commissioning.</li>
+            <li data-editable="true">Diagnosed system faults and interface failures using root-cause analysis and functional testing, reducing fault resolution time by <strong>25%</strong>.</li>
+            <li data-editable="true">Supervised commissioning engineers, supervisors, and technicians by allocating scopes and enforcing safety controls, maintaining <strong>zero commissioning-related incidents</strong>.</li>
+          </ul>
+          <div id="reda-extra" class="collapsible-extra">
+            <ul class="bullet-list">
+              <li data-editable="true">Resolved technical queries across low-current systems by engaging designers and vendors, preventing rework and commissioning delays.</li>
+              <li data-editable="true">Defined KPIs for senior management by tracking testing progress, defects, and readiness status to improve schedule and risk visibility.</li>
+              <li data-editable="true">Documented commissioning records, test results, backups, and as-built data with audit-ready traceability across authority and client reviews.</li>
+              <li data-editable="true">Delivered operation &amp; maintenance training and technical reports to operations and design teams.</li>
+            </ul>
+          </div>
+          <button type="button" class="toggle-details-btn" onclick="toggleExtra('reda-extra', this)">Show Additional Commissioning Responsibilities (+)</button>
+        </article>
+
+        <!-- Aker Kvaerner -->
+        <article class="timeline-item">
+          <div class="timeline-top">
+            <div>
+              <h3 class="role-title" data-editable="true">Instrument Field Engineer</h3>
+              <div class="company-line" data-editable="true">Aker Kvaerner Gulf Ltd. · Yanbu, Al Madinah Province (YANSAB Polyolefins Project)</div>
+            </div>
+            <span class="period-badge">Jun 2008 – Jan 2009</span>
+          </div>
+          <ul class="bullet-list">
+            <li data-editable="true">Supported the <strong>YANSAB (Yanbu SABIC) Polyolefins Project</strong>, contributing to timely commissioning of critical industrial instrumentation systems.</li>
+            <li data-editable="true">Conducted inspections of wiring terminations, instruments, cable trays, panels, and impulse tubing, achieving <strong>98% conformity</strong> with design requirements.</li>
+            <li data-editable="true">Collaborated with vendors and contractors to resolve quality and construction issues, reducing rework by <strong>15%</strong>, and tracked RFIs/progress to improve reporting accuracy and visibility by <strong>20%</strong>.</li>
+          </ul>
+          <div id="aker-extra" class="collapsible-extra">
+            <ul class="bullet-list">
+              <li data-editable="true">Reviewed P&amp;IDs, ISS, IDS, IIS, wiring diagrams, and tubing hookups for specification compliance.</li>
+              <li data-editable="true">Redlined drawings, loop diagrams, and datasheets to reflect on-site modifications and facilitated work permits in live/commissioning areas.</li>
+              <li data-editable="true">Troubleshot instrumentation and performed pressure/service testing to verify calibration accuracy and operational readiness.</li>
+            </ul>
+          </div>
+          <button type="button" class="toggle-details-btn" onclick="toggleExtra('aker-extra', this)">Show YANSAB Scope Details (+)</button>
+        </article>
+
+        <!-- Reliance -->
+        <article class="timeline-item">
+          <div class="timeline-top">
+            <div>
+              <h3 class="role-title" data-editable="true">Electrical Field Engineer</h3>
+              <div class="company-line" data-editable="true">Reliance · Kaiga, Karnataka (Nuclear Power Plant Project)</div>
+            </div>
+            <span class="period-badge">Aug 2007 – Apr 2008</span>
+          </div>
+          <ul class="bullet-list">
+            <li data-editable="true">Contributed to the execution of the <strong>Nuclear Power Plant project at Kaiga, India</strong>, directing installation and testing of MCC panels, annunciator panels, interposing relay panels, and lighting distribution boards.</li>
+            <li data-editable="true">Executed deployment and verification of street/fence lighting, battery banks, and battery chargers, reducing installation errors by <strong>15%</strong>.</li>
+            <li data-editable="true">Orchestrated UPS installation, testing, RFIs, and inspections—accelerating approval timelines by <strong>20%</strong> while maintaining <strong>zero reportable safety incidents</strong>.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Searchable & Filterable OEM & Technical Matrix -->
+  <section id="oem-matrix" class="band band-alt">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Multi-Vendor Command &amp; OEM Training</div>
+          <h2 class="section-title">Technical Capabilities &amp; OEM Matrix</h2>
+          <p class="section-sub">Filter by engineering domain or search any platform, controller, protocol, or server architecture.</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-pills" role="group" aria-label="Filter Technical Domains">
+          <button type="button" class="filter-pill active" onclick="filterMatrix('all', this)">All Domains (6)</button>
+          <button type="button" class="filter-pill" onclick="filterMatrix('fire', this)">Fire &amp; Suppression</button>
+          <button type="button" class="filter-pill" onclick="filterMatrix('acs', this)">Access Control &amp; Perimeter</button>
+          <button type="button" class="filter-pill" onclick="filterMatrix('cctv', this)">CCTV &amp; VMS</button>
+          <button type="button" class="filter-pill" onclick="filterMatrix('ha-it', this)">HA Servers &amp; Industrial IT</button>
+        </div>
+        <input type="search" id="matrixSearch" class="search-input" placeholder="Search Hikvision, Simplex, Lenel, Genetec, Modbus..." oninput="applyMatrixFilter()" />
+      </div>
+
+      <div id="matrixGrid" class="matrix-grid">
+        <!-- 1. Fire Alarm & Detection -->
+        <article class="domain-card" data-domain="fire" data-search="fire alarm tyco simplex 4100es tsw honeywell notifier onyx nfs-320 nfs2-640 nfs2-3030 autronica bs-420 autromaster vesda xtralis nfpa 72">
+          <div>
+            <span class="domain-badge amber">Fire Detection &amp; Alarm</span>
+            <h3>Fire Alarm Panels &amp; Aspirating</h3>
+            <div class="oem-tags">
+              <span class="oem-tag">Tyco-Simplex (4100ES, TSW)</span>
+              <span class="oem-tag">Notifier ONYX (NFS-320, NFS2-640, NFS2-3030)</span>
+              <span class="oem-tag">Autronica (BS-420, Autromaster)</span>
+              <span class="oem-tag">Honeywell VESDA - Xtralis</span>
+            </div>
+          </div>
+          <p>Panel programming, cause-and-effect matrices, loop diagnostics, aspirating smoke detector commissioning, and graphic workstation verification.</p>
+        </article>
+
+        <!-- 2. Suppression & Integration -->
+        <article class="domain-card" data-domain="fire ha-it" data-search="fire suppression fire-pro aerosol novec 1230 bacnet modbus nfn gw gateway integration nfpa 2010">
+          <div>
+            <span class="domain-badge amber">Suppression &amp; Protocols</span>
+            <h3>Suppression &amp; 3rd-Party Integration</h3>
+            <div class="oem-tags">
+              <span class="oem-tag">Fire-Pro Aerosol System</span>
+              <span class="oem-tag">Clean Agent / Gas Suppression</span>
+              <span class="oem-tag">BACnet</span>
+              <span class="oem-tag">MODBUS</span>
+              <span class="oem-tag">NFN Gateway</span>
+            </div>
+          </div>
+          <p>Release/abort interlock testing, enclosure integrity coordination, and bi-directional alarm/telemetry integration to BMS, SCADA, and DCS platforms.</p>
+        </article>
+
+        <!-- 3. Access Control & Perimeter (Includes Hikvision) -->
+        <article class="domain-card highlight-hik" data-domain="acs" data-search="access control lenel onguard core professional hikvision ds-k2600 minmoe hikcentral acs cias perimeter road blockers uvss">
+          <div>
+            <span class="domain-badge">Access Control &amp; Perimeter</span>
+            <h3>Access Control, Hikvision ACS &amp; PIDS</h3>
+            <div class="oem-tags">
+              <span class="oem-tag">Lenel OnGuard (Core &amp; Pro)</span>
+              <span class="oem-tag hik">Hikvision ACS (DS-K2600, MinMoe, HikCentral)</span>
+              <span class="oem-tag">CIAS PIDS &amp; HVM Barriers</span>
+              <span class="oem-tag">Fixed UVSS</span>
+            </div>
+          </div>
+          <p>Multi-door controller commissioning, credential/privilege rules, Hikvision DS-K2600 &amp; HikCentral access workflows, anti-passback, perimeter zoning, and vehicle barrier interlocks.</p>
+        </article>
+
+        <!-- 4. CCTV & VMS (Includes Hikvision) -->
+        <article class="domain-card highlight-hik" data-domain="cctv" data-search="cctv vms genetec otc etc milestone geutebruck dahua axis hikvision hikcentral professional acusense anpr smart wall">
+          <div>
+            <span class="domain-badge emerald">Video Surveillance (VMS)</span>
+            <h3>CCTV, Hikvision VMS &amp; Analytics</h3>
+            <div class="oem-tags">
+              <span class="oem-tag hik">Hikvision (HikCentral Pro, AcuSense, ANPR)</span>
+              <span class="oem-tag">Genetec (OTC &amp; ETC)</span>
+              <span class="oem-tag">Milestone</span>
+              <span class="oem-tag">Geutebrück</span>
+              <span class="oem-tag">Dahua</span>
+              <span class="oem-tag">Axis</span>
+            </div>
+          </div>
+          <p>Camera calibration, HikCentral VMS &amp; Smart Wall decoding, Genetec OTC/ETC commissioning, ANPR/LPR tuning, and event-triggered video call-ups.</p>
+        </article>
+
+        <!-- 5. HA Servers & Storage (Includes Hikvision) -->
+        <article class="domain-card highlight-hik" data-domain="ha-it cctv acs" data-search="high availability servers failover nec express cluster hikvision hikcentral sys ads hot standby n+1 san nvr failover sql server">
+          <div>
+            <span class="domain-badge">High-Availability &amp; Servers</span>
+            <h3>HA Failover Clusters &amp; Hikvision Redundancy</h3>
+            <div class="oem-tags">
+              <span class="oem-tag">NEC ExpressCluster (ACS Failover)</span>
+              <span class="oem-tag hik">Hikvision HikCentral HA (SYS/ADS &amp; N+1)</span>
+              <span class="oem-tag">Windows Server &amp; SQL Failover</span>
+              <span class="oem-tag">SAN / NVR Redundancy</span>
+            </div>
+          </div>
+          <p>Active-passive server failover testing, NEC ExpressCluster validation, HikCentral Hot Standby SYS/ADS &amp; N+1 storage failover, and automated database/config backups.</p>
+        </article>
+
+        <!-- 6. Industrial IT, Instrumentation & Automation -->
+        <article class="domain-card" data-domain="ha-it" data-search="fortinet fortigate vlan firewall moxa mgate modbus rs232 scada dcs plc instrumentation yansab kaiga ups mcc">
+          <div>
+            <span class="domain-badge emerald">Industrial IT &amp; Automation</span>
+            <h3>Network Segmentation, SCADA &amp; Field T&amp;C</h3>
+            <div class="oem-tags">
+              <span class="oem-tag">Fortinet FortiGate VLANs</span>
+              <span class="oem-tag">Moxa MGate Gateways</span>
+              <span class="oem-tag">DCS / PLC / SCADA</span>
+              <span class="oem-tag">Instrumentation &amp; MCC/UPS</span>
+            </div>
+          </div>
+          <p>Segmented ACS/CCTV VLAN policies, RS-232/Modbus serial-to-IP bridging, loop/pressure verification, and MCC/UPS/battery commissioning.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flagship Project Case Studies -->
+  <section id="projects" class="band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Verified Execution Dossiers</div>
+          <h2 class="section-title">Flagship Project Case Studies</h2>
+          <p class="section-sub">Structured around Challenge, Engineering Solution, and Handover Outcome across power, utilities, giga-projects, petrochemicals, and nuclear infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-pills" role="group" aria-label="Filter Projects by Sector">
+          <button type="button" class="filter-pill active" onclick="filterProjects('all', this)">All Projects</button>
+          <button type="button" class="filter-pill" onclick="filterProjects('power', this)">Substations &amp; Power</button>
+          <button type="button" class="filter-pill" onclick="filterProjects('utilities', this)">Water, Utilities &amp; Giga</button>
+          <button type="button" class="filter-pill" onclick="filterProjects('industrial', this)">Petrochemical &amp; Nuclear</button>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-sector="utilities">
+          <div>
+            <div class="project-meta">
+              <span class="sector-pill">Water &amp; Power Infrastructure</span>
+              <span class="hcis-pill">SCADA / VLAN / Modbus</span>
+            </div>
+            <h3 data-editable="true">Shoaiba-5 &amp; Shoaiba-4 Interconnection</h3>
+            <div class="ceo-step"><strong>Challenge:</strong> Unify cross-site ACS/CCTV security visibility and reliable Modbus/RS-232 telemetry across interconnected plant assets without exposing isolated operational networks.</div>
+            <div class="ceo-step"><strong>Engineering Solution:</strong> Configured Fortinet FortiGate 100F segmented VLAN sub-interfaces and inter-VLAN policies linking Shoaiba-4 and Shoaiba-5, paired with Moxa MGate MB3180 gateways for RS-232/Modbus integration.</div>
+            <div class="ceo-step"><strong>Handover Outcome:</strong> Verified end-to-end alarm/status exchange, enforced network policy isolation, and achieved clean acceptance sign-off.</div>
+          </div>
+          <div class="project-footer">
+            <span class="stack-mini">FortiGate 100F · Moxa MB3180 · ACS/CCTV · Modbus</span>
+            <button type="button" class="btn btn-outline-dark" onclick="openProjectModal('shoaiba')">Technical Dossier</button>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-sector="power">
+          <div>
+            <div class="project-meta">
+              <span class="sector-pill">380kV High-Voltage Substation</span>
+              <span class="hcis-pill">HCIS SEC-02 / 04 / 06 · Stage 4</span>
+            </div>
+            <h3 data-editable="true">Yanbu-4 380kV Substation</h3>
+            <div class="ceo-step"><strong>Challenge:</strong> Commission integrated physical security, access control, perimeter detection, and fire alarm systems to pass strict HCIS consultant inspection and handover requirements.</div>
+            <div class="ceo-step"><strong>Engineering Solution:</strong> Executed point-to-point loop verification, cause-and-effect logic validation, security integration testing, and complete HCIS compliance documentation packages.</div>
+            <div class="ceo-step"><strong>Handover Outcome:</strong> Passed HCIS consultant evaluation and progressed cleanly through Stage 4 handover milestones with zero unresolved observations.</div>
+          </div>
+          <div class="project-footer">
+            <span class="stack-mini">HCIS Stage 4 · Fire Alarm · ACS · CCTV · PIDS</span>
+            <button type="button" class="btn btn-outline-dark" onclick="openProjectModal('yanbu4')">Technical Dossier</button>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-sector="utilities">
+          <div>
+            <div class="project-meta">
+              <span class="sector-pill">Giga-Project &amp; Utilities PPP</span>
+              <span class="hcis-pill">Integrated T&amp;C · Workstations</span>
+            </div>
+            <h3 data-editable="true">AMAALA Utilities PPP</h3>
+            <div class="ceo-step"><strong>Challenge:</strong> Coordinate multi-system fire and security commissioning, central monitoring workstations, and live functional demonstrations under tight giga-project readiness schedules.</div>
+            <div class="ceo-step"><strong>Engineering Solution:</strong> Led field T&amp;C execution, configured operator workstations, resolved vendor interface/licensing bottlenecks proactively, and tracked punch closure with project teams.</div>
+            <div class="ceo-step"><strong>Handover Outcome:</strong> Delivered verified functional test records, live system demonstrations, and client/consultant sign-off readiness.</div>
+          </div>
+          <div class="project-footer">
+            <span class="stack-mini">Fire &amp; Security T&amp;C · Central Workstations · SAT</span>
+            <button type="button" class="btn btn-outline-dark" onclick="openProjectModal('amaala')">Technical Dossier</button>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card" data-sector="utilities">
+          <div>
+            <div class="project-meta">
+              <span class="sector-pill">Hikvision Enterprise &amp; Perimeter</span>
+              <span class="hcis-pill">ACS · HA · VMS · UVSS</span>
+            </div>
+            <h3 data-editable="true">Integrated Hikvision Security, CIAS PIDS &amp; UVSS Operations</h3>
+            <div class="ceo-step"><strong>Challenge:</strong> Deliver unified access control, high-availability server/storage redundancy, perimeter intrusion detection, ANPR, and under-vehicle inspection with clear operator SOPs.</div>
+            <div class="ceo-step"><strong>Engineering Solution:</strong> Commissioned Hikvision DS-K2600 access controllers, HikCentral Professional ACS/VMS with SYS/ADS &amp; N+1 failover, CIAS PIDS, and Fixed UVSS, paired with illustrated O&amp;M training manuals.</div>
+            <div class="ceo-step"><strong>Handover Outcome:</strong> Validated failover continuity, alarm-to-camera call-ups, and trained end-user operations teams for autonomous daily running.</div>
+          </div>
+          <div class="project-footer">
+            <span class="stack-mini">HikCentral HA · DS-K2600 · CIAS · ANPR · UVSS</span>
+            <button type="button" class="btn btn-outline-dark" onclick="openProjectModal('hikvision')">Technical Dossier</button>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card" data-sector="power">
+          <div>
+            <div class="project-meta">
+              <span class="sector-pill">380kV Substations &amp; Bulk Storage</span>
+              <span class="hcis-pill">Fire · Suppression · Security</span>
+            </div>
+            <h3 data-editable="true">Sabtank Yanbu, AlUla, Aseela &amp; Arafat 380kV</h3>
+            <div class="ceo-step"><strong>Challenge:</strong> Maintain consistent commissioning quality, cause-and-effect accuracy, and suppression/alarm readiness across multiple high-consequence Western Region sites.</div>
+            <div class="ceo-step"><strong>Engineering Solution:</strong> Standardized pre-commissioning checklists, panel/detector testing across Simplex, Notifier, Autronica, VESDA, and Fire-Pro systems, and coordinated vendor/QC sign-offs.</div>
+            <div class="ceo-step"><strong>Handover Outcome:</strong> Achieved 100% system acceptance across completed scopes with traceable test sheets and O&amp;M handover deliverables.</div>
+          </div>
+          <div class="project-footer">
+            <span class="stack-mini">Simplex · Notifier · Autronica · VESDA · Fire-Pro</span>
+            <button type="button" class="btn btn-outline-dark" onclick="openProjectModal('substations')">Technical Dossier</button>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card" data-sector="industrial">
+          <div>
+            <div class="project-meta">
+              <span class="sector-pill">Petrochemical &amp; Nuclear Power</span>
+              <span class="hcis-pill">98% Conformity · Zero Incidents</span>
+            </div>
+            <h3 data-editable="true">YANSAB Polyolefins &amp; Kaiga Nuclear Power Plant</h3>
+            <div class="ceo-step"><strong>Challenge:</strong> Execute strict instrumentation and electrical field verification in high-hazard petrochemical and nuclear power environments with zero safety compromises.</div>
+            <div class="ceo-step"><strong>Engineering Solution:</strong> Performed loop/impulse tubing/panel inspections on YANSAB (Aker Kvaerner) and MCC, UPS, battery bank, and annunciator testing on Kaiga NPP (Reliance) under rigorous permit controls.</div>
+            <div class="ceo-step"><strong>Handover Outcome:</strong> Achieved 98% design conformity, 15%–20% rework/approval improvements, and zero reportable safety incidents.</div>
+          </div>
+          <div class="project-footer">
+            <span class="stack-mini">Instrumentation · MCC · UPS · Battery Banks · PTW</span>
+            <button type="button" class="btn btn-outline-dark" onclick="openProjectModal('industrial')">Technical Dossier</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive High-Availability Architecture & Field RCA -->
+  <section id="architecture" class="band band-alt">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">System Design &amp; Resilience</div>
+          <h2 class="section-title">High-Availability (HA) Topologies</h2>
+          <p class="section-sub">Click any architecture tier below to inspect commissioning, failover, and integration details (sanitized for client &amp; HCIS security).</p>
+        </div>
+      </div>
+
+      <div class="arch-switcher">
+        <button type="button" id="archBtnHik" class="btn btn-primary" onclick="switchArch('hik', this)">Topology A: HikCentral HA &amp; Unified Security</button>
+        <button type="button" id="archBtnEnterprise" class="btn btn-outline-dark" onclick="switchArch('enterprise', this)">Topology B: Lenel OnGuard + Genetec HA &amp; Fire/SCADA</button>
+      </div>
+
+      <div class="arch-box">
+        <div id="archNodes" class="arch-grid"></div>
+        <div id="archInspector" class="arch-inspector">
+          <h4>Select a Node Above</h4>
+          <p>Click any architectural tier to view failover behavior, network segmentation, and commissioning validation checks.</p>
+        </div>
+      </div>
+
+      <!-- Field Root-Cause Analysis Showcase -->
+      <div id="rca" style="margin-top: 42px;">
+        <div class="section-header" style="margin-bottom: 14px;">
+          <div>
+            <div class="section-tag">Root-Cause Engineering (-25% Fault Resolution Time)</div>
+            <h3 class="section-title" style="font-size: 23px;">Field Troubleshooting &amp; Turnaround Highlights</h3>
+          </div>
+        </div>
+
+        <div class="rca-grid">
+          <article class="rca-card">
+            <h4 data-editable="true">NFN Gateway &amp; Workstation Event Sync</h4>
+            <p data-editable="true">Isolated network/gateway polling and configuration mismatches between fire alarm panels, NFN Gateway, and operator workstations, restoring real-time event annunciation and audit logging.</p>
+          </article>
+          <article class="rca-card">
+            <h4 data-editable="true">Cross-Site VLAN &amp; Modbus Telemetry</h4>
+            <p data-editable="true">Validated segmented ACS/CCTV VLAN routing across FortiGate policies and serial-to-IP Modbus/RS-232 register mapping via Moxa MGate gateways to eliminate dropped status updates.</p>
+          </article>
+          <article class="rca-card">
+            <h4 data-editable="true">HVM Hydraulic, ANPR &amp; ACS Alarm Closure</h4>
+            <p data-editable="true">Resolved barrier poppet valve leakage, ANPR camera capture/trigger alignment, and ACS alarm integration items ahead of consultant and HCIS handover sign-offs.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Credentials, Education & Languages -->
+  <section id="credentials" class="band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Qualifications &amp; Background</div>
+          <h2 class="section-title">Licenses, Certifications, Education &amp; Languages</h2>
+          <p class="section-sub">Verified project management, NFPA code credentials, OEM factory trainings, academic degrees, and working languages.</p>
+        </div>
+      </div>
+
+      <div class="creds-grid">
+        <!-- Left: Licenses & Certifications -->
+        <div class="panel">
+          <h3>Licenses &amp; Certifications</h3>
+
+          <div class="nfpa-verify-card">
+            <div class="nfpa-verify-title">2025 NFPA 72, National Fire Alarm and Signaling System Code Online Training Series</div>
+            <div class="nfpa-verify-meta">Issuer: NFPA · Issued: Oct 2026 · Credential ID: 2144218139</div>
+          </div>
+
+          <div class="nfpa-verify-card">
+            <div class="nfpa-verify-title">2026 NFPA 70, National Electrical Code (NEC)</div>
+            <div class="nfpa-verify-meta">Issuer: NFPA · Issued: Oct 2026 · Credential ID: 2144219105</div>
+          </div>
+
+          <ul class="cert-list">
+            <li data-editable="true"><strong>PMP®</strong> — Project Management Institute (Project Management Professional)</li>
+            <li data-editable="true"><strong>HCIS Directives &amp; NFPA Codes</strong> — HCIS SEC-02, SEC-04, SEC-06 (Stage 4 Handovers); NFPA 4, NFPA 70, NFPA 72, NFPA 75, NFPA 2010</li>
+            <li data-editable="true"><strong>Fire Alarm &amp; Suppression OEM Training</strong> — NOTIFIER ONYX Series (NFS-320, NFS2-640, NFS2-3030) &amp; Onyx Workstation; TYCO-SIMPLEX (4100ES, TSW); AUTRONICA (BS-420, AUTROMASTER); Honeywell VESDA - Xtralis; Fire-Pro Aerosol System</li>
+            <li data-editable="true"><strong>3rd-Party Integration</strong> — BACnet, MODBUS, NFN Gateway</li>
+            <li data-editable="true"><strong>Access Control &amp; HA Cluster Training</strong> — Lenel OnGuard Core &amp; Professional Access Control; NEC ExpressCluster for ACS Failover Servers; Hikvision Enterprise ACS/VMS/HA</li>
+            <li data-editable="true"><strong>CCTV &amp; VMS Training</strong> — Genetec (OTC &amp; ETC), Milestone, Geutebrück, Dahua, Axis, Hikvision HikCentral</li>
+          </ul>
+        </div>
+
+        <!-- Right: Education & Languages -->
+        <div class="panel">
+          <h3>Education</h3>
+          <div class="edu-item">
+            <div class="edu-deg" data-editable="true">DCS, PLC SCADA Systems, Variable Speed Drives, Industrial Process Management &amp; Panel Designing</div>
+            <div class="edu-inst" data-editable="true">Prolific Technology, Bangalore, India · Aug 2009</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-deg" data-editable="true">Bachelor of Electrical / Electronics Engineering</div>
+            <div class="edu-inst" data-editable="true">NMAMIT (Nitte, Karnataka, India) · Electrical-Power Systems, Power Electronics, Digital Electronics, Computers &amp; Networks · Jan 2007</div>
+          </div>
+
+          <h3 style="margin-top: 18px;">Languages</h3>
+          <div class="lang-row">
+            <div class="lang-chip">
+              <div class="lang-name">English</div>
+              <div class="lang-level">Advanced</div>
+            </div>
+            <div class="lang-chip">
+              <div class="lang-name">Hindi</div>
+              <div class="lang-level">Advanced</div>
+            </div>
+            <div class="lang-chip">
+              <div class="lang-name">Urdu</div>
+              <div class="lang-level">Upper Intermediate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Abdul Khader Shameer, PMP®</strong> · Jeddah, Saudi Arabia · +966 504617630 · khazam2007@gmail.com
+      </div>
+      <div>
+        All site diagrams and technical topologies are sanitized for client &amp; HCIS information-security compliance.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Technical Dossier / Add Project Modal -->
+  <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Project Technical Dossier</h3>
+        <button type="button" class="btn btn-outline-dark" onclick="closeModal()">Close</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const ARCH_DATA = {
+      hik: {
+        nodes: [
+          {
+            tag: "Tier 1 · HA Core",
+            title: "HikCentral Pro SYS/ADS HA",
+            sub: "Hot Standby Master-Slave failover & database redundancy",
+            detail: "Validates primary-to-standby service failover, heartbeat continuity, user session recovery, and synchronized system/alarm configurations across HikCentral Professional SYS and ADS nodes."
+          },
+          {
+            tag: "Tier 2 · Storage",
+            title: "N+1 Hot Spare & SAN/NVR",
+            sub: "Recording continuity, RAID health & smart retention",
+            detail: "Verifies continuous stream recording, automatic N+1 / failover storage takeover during recording node or disk faults, and playback integrity across retention windows."
+          },
+          {
+            tag: "Tier 3 · Edge ACS & VMS",
+            title: "DS-K2600, MinMoe & Cameras",
+            sub: "Door controllers, biometrics, AcuSense VCA & ANPR",
+            detail: "Tests Hikvision DS-K2600 access controllers, MinMoe terminals, door forced/held/duress alarms, AcuSense intrusion/line-crossing triggers, ANPR capture accuracy, and Fixed UVSS integration."
+          },
+          {
+            tag: "Tier 4 · Control & SOPs",
+            title: "Smart Wall & Operator SOPs",
+            sub: "Video wall call-ups, alarm workflows & user training",
+            detail: "Configures alarm-to-monitor call-ups on decoding walls and delivers structured Operation & Maintenance manuals and hands-on operator training."
+          }
+        ]
+      },
+      enterprise: {
+        nodes: [
+          {
+            tag: "Tier 1 · ACS Cluster",
+            title: "Lenel OnGuard + NEC Cluster",
+            sub: "Failover servers, SQL replication & badge rules",
+            detail: "Validates NEC ExpressCluster failover behavior, SQL database readiness, cardholder/credential synchronization, and door/perimeter alarm handling in Lenel OnGuard."
+          },
+          {
+            tag: "Tier 2 · VMS & Analytics",
+            title: "Genetec (OTC & ETC) / VMS",
+            sub: "Multi-vendor cameras, event rules & monitoring",
+            detail: "Commissioned Genetec OTC/ETC, Milestone, Geutebrück, Axis, and Dahua video streams with event-to-action camera presets and operator alarm verification."
+          },
+          {
+            tag: "Tier 3 · Fire & Suppression",
+            title: "Simplex, Notifier, Autronica",
+            sub: "VESDA-Xtralis, Fire-Pro, BACnet, MODBUS & NFN GW",
+            detail: "Executes loop/cause-and-effect testing, aspirating smoke and Fire-Pro aerosol interlock verification, and BACnet/MODBUS/NFN Gateway alarm telemetry."
+          },
+          {
+            tag: "Tier 4 · Segmentation",
+            title: "FortiGate VLANs & Moxa MGate",
+            sub: "Isolated ACS/CCTV VLANs & RS-232/Modbus bridging",
+            detail: "Enforces segmented VLAN sub-interfaces and firewall rules between sites while bridging RS-232/Modbus serial points via Moxa MGate gateways to SCADA/DCS."
+          }
+        ]
+      }
+    };
+
+    const DOSSIER_DETAILS = {
+      shoaiba: {
+        title: "Shoaiba-5 & Shoaiba-4 Interconnection — Technical Dossier",
+        bullets: [
+          "Configured Fortinet FortiGate 100F firewall with segmented ACS and CCTV VLAN sub-interfaces and controlled inter-VLAN policies linking Shoaiba-4 and Shoaiba-5.",
+          "Established RS-232/Modbus serial-to-IP gateway communication via Moxa MGate MB3180 for plant alarm and status exchange.",
+          "Conducted end-to-end failover, policy enforcement, and telemetry validation prior to client/operations handover."
+        ]
+      },
+      yanbu4: {
+        title: "Yanbu-4 380kV Substation — Technical Dossier",
+        bullets: [
+          "Executed commissioning and functional testing across fire detection/alarm, access control, perimeter intrusion, and integrated security systems.",
+          "Aligned documentation, test sheets, and system configurations with HCIS directives (SEC-02, SEC-04, SEC-06) and Stage 4 handover requirements.",
+          "Passed HCIS consultant inspection and achieved Stage 4 handover acceptance."
+        ]
+      },
+      amaala: {
+        title: "AMAALA Utilities PPP — Technical Dossier",
+        bullets: [
+          "Led field testing & commissioning activities, central workstation setup, and integrated functional demonstrations.",
+          "Partnered with vendors and project stakeholders to close technical queries and punch items without schedule slippage."
+        ]
+      },
+      hikvision: {
+        title: "Integrated Hikvision Security, CIAS PIDS & UVSS — Technical Dossier",
+        bullets: [
+          "Commissioned Hikvision DS-K2600 series access control hardware and HikCentral Professional ACS/VMS with Hot Standby SYS/ADS failover and N+1 storage redundancy.",
+          "Integrated perimeter intrusion detection (CIAS), ANPR/LPR, and Fixed UVSS workflows with operator alarm escalation.",
+          "Authored illustrated O&M training manuals and conducted end-user operational training."
+        ]
+      },
+      substations: {
+        title: "Sabtank Yanbu, AlUla, Aseela & Arafat 380kV — Technical Dossier",
+        bullets: [
+          "Executed testing & commissioning across Tyco-Simplex, Honeywell Notifier ONYX, Autronica, VESDA-Xtralis, and Fire-Pro aerosol suppression systems.",
+          "Standardized pre-commissioning checklists, loop/detector verification, and cause-and-effect testing across multiple Western Region sites."
+        ]
+      },
+      industrial: {
+        title: "YANSAB Polyolefins & Kaiga Nuclear Power Plant — Technical Dossier",
+        bullets: [
+          "YANSAB (Aker Kvaerner): Inspected instrumentation terminations, panels, cable trays, and impulse tubing (98% conformity), redlined drawings/loops, and supported pressure/service testing.",
+          "Kaiga NPP (Reliance): Directed MCC, annunciator, interposing relay, LDB, UPS, battery bank/charger, and street/fence lighting testing with zero reportable safety incidents."
+        ]
+      }
+    };
+
+    let currentArchKey = "hik";
+
+    function renderArchitecture(key) {
+      currentArchKey = key;
+      const nodesContainer = document.getElementById("archNodes");
+      const inspector = document.getElementById("archInspector");
+      const data = ARCH_DATA[key];
+
+      nodesContainer.innerHTML = data.nodes.map((n, idx) => `
+        <button type="button" class="arch-node ${idx === 0 ? "selected" : ""}" onclick="selectArchNode(${idx}, this)">
+          <div class="arch-node-tag">${n.tag}</div>
+          <div class="arch-node-title">${n.title}</div>
+          <div class="arch-node-sub">${n.sub}</div>
+        </button>
+      `).join("");
+
+      const first = data.nodes[0];
+      inspector.innerHTML = `<h4>${first.title} (${first.tag})</h4><p>${first.detail}</p>`;
+    }
+
+    function selectArchNode(index, el) {
+      document.querySelectorAll(".arch-node").forEach(btn => btn.classList.remove("selected"));
+      el.classList.add("selected");
+      const item = ARCH_DATA[currentArchKey].nodes[index];
+      document.getElementById("archInspector").innerHTML = `<h4>${item.title} (${item.tag})</h4><p>${item.detail}</p>`;
+    }
+
+    function switchArch(key, btn) {
+      document.getElementById("archBtnHik").className = key === "hik" ? "btn btn-primary" : "btn btn-outline-dark";
+      document.getElementById("archBtnEnterprise").className = key === "enterprise" ? "btn btn-primary" : "btn btn-outline-dark";
+      renderArchitecture(key);
+    }
+
+    function toggleExtra(id, btn) {
+      const box = document.getElementById(id);
+      const isOpen = box.classList.toggle("open");
+      btn.textContent = isOpen ? "Hide Additional Details (-)" : "Show Additional Details (+)";
+    }
+
+    let activeDomainFilter = "all";
+
+    function filterMatrix(domain, btn) {
+      activeDomainFilter = domain;
+      document.querySelectorAll("#oem-matrix .filter-pill").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      applyMatrixFilter();
+    }
+
+    function applyMatrixFilter() {
+      const q = (document.getElementById("matrixSearch").value || "").toLowerCase().trim();
+      document.querySelectorAll("#matrixGrid .domain-card").forEach(card => {
+        const domains = (card.getAttribute("data-domain") || "").split(" ");
+        const searchBlob = (card.getAttribute("data-search") || "") + " " + card.innerText.toLowerCase();
+        const domainMatch = activeDomainFilter === "all" || domains.includes(activeDomainFilter);
+        const queryMatch = !q || searchBlob.includes(q);
+        card.style.display = (domainMatch && queryMatch) ? "flex" : "none";
+      });
+    }
+
+    function filterProjects(sector, btn) {
+      document.querySelectorAll("#projects .filter-pill").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll("#projectsGrid .project-card").forEach(card => {
+        const sec = card.getAttribute("data-sector");
+        card.style.display = (sector === "all" || sec === sector) ? "flex" : "none";
+      });
+    }
+
+    function openProjectModal(key) {
+      const item = DOSSIER_DETAILS[key];
+      if (!item) return;
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalBody").innerHTML = `
+        <ul class="bullet-list">
+          ${item.bullets.map(b => `<li>${b}</li>`).join("")}
+        </ul>
+      `;
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function openAddProjectModal() {
+      document.getElementById("modalTitle").textContent = "Add Custom Project Case Study";
+      document.getElementById("modalBody").innerHTML = `
+        <form onsubmit="submitNewProject(event)">
+          <div class="form-group">
+            <label for="projTitle">Project / Facility Name</label>
+            <input id="projTitle" type="text" required placeholder="e.g., Western Region Substation Integration" />
+          </div>
+          <div class="form-group">
+            <label for="projSector">Sector Filter</label>
+            <select id="projSector">
+              <option value="power">Substations &amp; Power</option>
+              <option value="utilities">Water, Utilities &amp; Giga</option>
+              <option value="industrial">Petrochemical &amp; Nuclear</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="projChallenge">Challenge</label>
+            <textarea id="projChallenge" rows="2" required placeholder="Describe system, compliance, or integration challenge..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="projSolution">Engineering Solution</label>
+            <textarea id="projSolution" rows="2" required placeholder="Describe commissioning, programming, or HA/VLAN/SCADA execution..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="projOutcome">Handover Outcome</label>
+            <input id="projOutcome" type="text" required placeholder="e.g., 100% SAT acceptance & HCIS handover sign-off." />
+          </div>
+          <div class="form-group">
+            <label for="projStack">Systems / Stack Tag</label>
+            <input id="projStack" type="text" required placeholder="e.g., Simplex · HikCentral HA · FortiGate" />
+          </div>
+          <button type="submit" class="btn btn-primary">Add to Portfolio</button>
+        </form>
+      `;
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function submitNewProject(e) {
+      e.preventDefault();
+      const title = document.getElementById("projTitle").value.trim();
+      const sector = document.getElementById("projSector").value;
+      const challenge = document.getElementById("projChallenge").value.trim();
+      const solution = document.getElementById("projSolution").value.trim();
+      const outcome = document.getElementById("projOutcome").value.trim();
+      const stack = document.getElementById("projStack").value.trim();
+
+      const sectorLabel = sector === "power" ? "Substations & Power" : (sector === "utilities" ? "Water, Utilities & Giga" : "Petrochemical & Nuclear");
+      const card = document.createElement("article");
+      card.className = "project-card";
+      card.setAttribute("data-sector", sector);
+      card.innerHTML = `
+        <div>
+          <div class="project-meta">
+            <span class="sector-pill">${sectorLabel}</span>
+            <span class="hcis-pill">Added Case Study</span>
+          </div>
+          <h3>${title}</h3>
+          <div class="ceo-step"><strong>Challenge:</strong> ${challenge}</div>
+          <div class="ceo-step"><strong>Engineering Solution:</strong> ${solution}</div>
+          <div class="ceo-step"><strong>Handover Outcome:</strong> ${outcome}</div>
+        </div>
+        <div class="project-footer">
+          <span class="stack-mini">${stack}</span>
+        </div>
+      `;
+      document.getElementById("projectsGrid").prepend(card);
+      closeModal();
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").classList.remove("open");
+    }
+
+    document.getElementById("modalBackdrop").addEventListener("click", function (e) {
+      if (e.target === this) closeModal();
+    });
+
+    let editEnabled = false;
+    function toggleEditMode() {
+      editEnabled = !editEnabled;
+      document.body.classList.toggle("editing-enabled", editEnabled);
+      document.querySelectorAll('[data-editable="true"]').forEach(el => {
+        el.contentEditable = editEnabled ? "true" : "false";
+      });
+      const btn = document.getElementById("editModeBtn");
+      btn.textContent = editEnabled ? "Edit Mode: On" : "Edit Mode: Off";
+      btn.classList.toggle("active", editEnabled);
+    }
+
+    renderArchitecture("hik");
+  </script>
+</body>
+</html>
